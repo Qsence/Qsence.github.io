@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Layer lines comparison">
+  <rect width="960" height="540" fill="#F3F7FC"/>
+  <rect x="28" y="28" width="440" height="484" rx="16" fill="#fff" stroke="#D7DEE8"/>
+  <rect x="492" y="28" width="440" height="484" rx="16" fill="#fff" stroke="#1568B8" stroke-width="2"/>
+  <text x="248" y="68" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#8A9410">LOW-PRICE</text>
+  <text x="712" y="68" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#1568B8">QSENCE</text>
+  <!-- left rough wall -->
+  <g transform="translate(118,110)">
+    <rect x="0" y="20" width="260" height="340" rx="8" fill="#D5DAE2"/>
+    <path d="M0 55 H260 M0 78 H260 M0 108 H260 M0 125 H260 M0 155 H260 M0 190 H260 M0 205 H260 M0 240 H260 M0 268 H260 M0 300 H260 M0 330 H260" stroke="#8B93A0" stroke-width="3" opacity="0.85"/>
+    <path d="M20 70 C60 40, 100 95, 140 60 S220 100, 250 70" fill="none" stroke="#6B7280" stroke-width="4"/>
+    <path d="M10 200 C50 170, 90 230, 140 185 S210 235, 255 200" fill="none" stroke="#6B7280" stroke-width="3.5"/>
+  </g>
+  <!-- right clean wall -->
+  <g transform="translate(582,110)">
+    <rect x="0" y="20" width="260" height="340" rx="8" fill="#C5DBF0"/>
+    <path d="M0 52 H260 M0 76 H260 M0 100 H260 M0 124 H260 M0 148 H260 M0 172 H260 M0 196 H260 M0 220 H260 M0 244 H260 M0 268 H260 M0 292 H260 M0 316 H260 M0 340 H260" stroke="#5A9FD4" stroke-width="1.6" opacity="0.55"/>
+  </g>
+  <text x="248" y="480" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#5C6570">Rough uneven bands</text>
+  <text x="712" y="480" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#5C6570">Clean layer lines</text>
+</svg>
