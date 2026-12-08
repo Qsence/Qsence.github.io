@@ -1,0 +1,206 @@
+{
+  "generatedAt": "2026-08-01",
+  "count": 25,
+  "items": [
+    {
+      "id": "petg",
+      "name": "PETG",
+      "category": "petg",
+      "file": "assets/docs/tds/petg-tds-en.pdf",
+      "url": "https://qs3dprinterfilament.com/assets/docs/tds/petg-tds-en.pdf",
+      "revision": "2026-08-01"
+    },
+    {
+      "id": "matte-petg",
+      "name": "Matte PETG",
+      "category": "petg",
+      "file": "assets/docs/tds/matte-petg-tds-en.pdf",
+      "url": "https://qs3dprinterfilament.com/assets/docs/tds/matte-petg-tds-en.pdf",
+      "revision": "2026-08-01"
+    },
+    {
+      "id": "petg-trans",
+      "name": "Transparent PETG",
+      "category": "petg",
+      "file": "assets/docs/tds/petg-trans-tds-en.pdf",
+      "url": "https://qs3dprinterfilament.com/assets/docs/tds/petg-trans-tds-en.pdf",
+      "revision": "2026-08-01"
+    },
+    {
+      "id": "petg-shiny",
+      "name": "PETG Shiny",
+      "category": "petg",
+      "file": "assets/docs/tds/petg-shiny-tds-en.pdf",
+      "url": "https://qs3dprinterfilament.com/assets/docs/tds/petg-shiny-tds-en.pdf",
+      "revision": "2026-08-01"
+    },
+    {
+      "id": "pctg",
+      "name": "PCTG",
+      "category": "petg",
+      "file": "assets/docs/tds/pctg-tds-en.pdf",
+      "url": "https://qs3dprinterfilament.com/assets/docs/tds/pctg-tds-en.pdf",
+      "revision": "2026-08-01"
+    },
+    {
+      "id": "pla",
+      "name": "PLA",
+      "category": "pla",
+      "file": "assets/docs/tds/pla-tds-en.pdf",
+      "url": "https://qs3dprinterfilament.com/assets/docs/tds/pla-tds-en.pdf",
+      "revision": "2026-08-01"
+    },
+    {
+      "id": "pla-plus",
+      "name": "PLA+",
+      "category": "pla",
+      "file": "assets/docs/tds/pla-plus-tds-en.pdf",
+      "url": "https://qs3dprinterfilament.com/assets/docs/tds/pla-plus-tds-en.pdf",
+      "revision": "2026-08-01"
+    },
+    {
+      "id": "pla-matte",
+      "name": "PLA Matte",
+      "category": "pla",
+      "file": "assets/docs/tds/pla-matte-tds-en.pdf",
+      "url": "https://qs3dprinterfilament.com/assets/docs/tds/pla-matte-tds-en.pdf",
+      "revision": "2026-08-01"
+    },
+    {
+      "id": "pla-silk",
+      "name": "PLA Silk",
+      "category": "pla",
+      "file": "assets/docs/tds/pla-silk-tds-en.pdf",
+      "url": "https://qs3dprinterfilament.com/assets/docs/tds/pla-silk-tds-en.pdf",
+      "revision": "2026-08-01"
+    },
+    {
+      "id": "pla-wood",
+      "name": "PLA Wood",
+      "category": "pla",
+      "file": "assets/docs/tds/pla-wood-tds-en.pdf",
+      "url": "https://qs3dprinterfilament.com/assets/docs/tds/pla-wood-tds-en.pdf",
+      "revision": "2026-08-01"
+    },
+    {
+      "id": "abs",
+      "name": "ABS",
+      "category": "abs",
+      "file": "assets/docs/tds/abs-tds-en.pdf",
+      "url": "https://qs3dprinterfilament.com/assets/docs/tds/abs-tds-en.pdf",
+      "revision": "2026-08-01"
+    },
+    {
+      "id": "asa",
+      "name": "ASA",
+      "category": "abs",
+      "file": "assets/docs/tds/asa-tds-en.pdf",
+      "url": "https://qs3dprinterfilament.com/assets/docs/tds/asa-tds-en.pdf",
+      "revision": "2026-08-01"
+    },
+    {
+      "id": "tpu-95a",
+      "name": "TPU 95A",
+      "category": "flexible",
+      "file": "assets/docs/tds/tpu-95a-tds-en.pdf",
+      "url": "https://qs3dprinterfilament.com/assets/docs/tds/tpu-95a-tds-en.pdf",
+      "revision": "2026-08-01"
+    },
+    {
+      "id": "tpu-85a",
+      "name": "TPU 85A",
+      "category": "flexible",
+      "file": "assets/docs/tds/tpu-85a-tds-en.pdf",
+      "url": "https://qs3dprinterfilament.com/assets/docs/tds/tpu-85a-tds-en.pdf",
+      "revision": "2026-08-01"
+    },
+    {
+      "id": "tpu-90a",
+      "name": "TPU 90A",
+      "category": "flexible",
+      "file": "assets/docs/tds/tpu-90a-tds-en.pdf",
+      "url": "https://qs3dprinterfilament.com/assets/docs/tds/tpu-90a-tds-en.pdf",
+      "revision": "2026-08-01"
+    },
+    {
+      "id": "tpu-98a",
+      "name": "TPU 98A",
+      "category": "flexible",
+      "file": "assets/docs/tds/tpu-98a-tds-en.pdf",
+      "url": "https://qs3dprinterfilament.com/assets/docs/tds/tpu-98a-tds-en.pdf",
+      "revision": "2026-08-01"
+    },
+    {
+      "id": "tpu-72d",
+      "name": "TPU 72D",
+      "category": "flexible",
+      "file": "assets/docs/tds/tpu-72d-tds-en.pdf",
+      "url": "https://qs3dprinterfilament.com/assets/docs/tds/tpu-72d-tds-en.pdf",
+      "revision": "2026-08-01"
+    },
+    {
+      "id": "cf-pla",
+      "name": "CF PLA",
+      "category": "engineering",
+      "file": "assets/docs/tds/cf-pla-tds-en.pdf",
+      "url": "https://qs3dprinterfilament.com/assets/docs/tds/cf-pla-tds-en.pdf",
+      "revision": "2026-08-01"
+    },
+    {
+      "id": "cf-petg",
+      "name": "CF PETG",
+      "category": "engineering",
+      "file": "assets/docs/tds/cf-petg-tds-en.pdf",
+      "url": "https://qs3dprinterfilament.com/assets/docs/tds/cf-petg-tds-en.pdf",
+      "revision": "2026-08-01"
+    },
+    {
+      "id": "cf-asa",
+      "name": "CF ASA",
+      "category": "engineering",
+      "file": "assets/docs/tds/cf-asa-tds-en.pdf",
+      "url": "https://qs3dprinterfilament.com/assets/docs/tds/cf-asa-tds-en.pdf",
+      "revision": "2026-08-01"
+    },
+    {
+      "id": "cf-abs",
+      "name": "CF ABS",
+      "category": "engineering",
+      "file": "assets/docs/tds/cf-abs-tds-en.pdf",
+      "url": "https://qs3dprinterfilament.com/assets/docs/tds/cf-abs-tds-en.pdf",
+      "revision": "2026-08-01"
+    },
+    {
+      "id": "gf-petg",
+      "name": "GF PETG",
+      "category": "engineering",
+      "file": "assets/docs/tds/gf-petg-tds-en.pdf",
+      "url": "https://qs3dprinterfilament.com/assets/docs/tds/gf-petg-tds-en.pdf",
+      "revision": "2026-08-01"
+    },
+    {
+      "id": "pc",
+      "name": "PC",
+      "category": "engineering",
+      "file": "assets/docs/tds/pc-tds-en.pdf",
+      "url": "https://qs3dprinterfilament.com/assets/docs/tds/pc-tds-en.pdf",
+      "revision": "2026-08-01"
+    },
+    {
+      "id": "petg-esd",
+      "name": "PETG-ESD",
+      "category": "engineering",
+      "file": "assets/docs/tds/petg-esd-tds-en.pdf",
+      "url": "https://qs3dprinterfilament.com/assets/docs/tds/petg-esd-tds-en.pdf",
+      "revision": "2026-08-01"
+    },
+    {
+      "id": "pha",
+      "name": "PHA",
+      "category": "biomaterial",
+      "file": "assets/docs/tds/pha-tds-en.pdf",
+      "url": "https://qs3dprinterfilament.com/assets/docs/tds/pha-tds-en.pdf",
+      "revision": "2026-08-01"
+    }
+  ]
+}
